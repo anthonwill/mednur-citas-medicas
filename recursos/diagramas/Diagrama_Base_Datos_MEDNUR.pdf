@@ -1,0 +1,579 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1920 1360] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R /F4 7 0 R >> >> /Contents 8 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Length 19635 >>
+stream
+0.980 0.988 1.000 rg
+0.00 0.00 1920.00 1360.00 re f
+0.059 0.161 0.259 rg
+0.00 1298.00 1920.00 62.00 re f
+0.898 0.722 0.043 rg
+0.00 1294.00 1920.00 4.00 re f
+1.000 1.000 1.000 rg
+BT /F2 16.0 Tf 28.00 1332.00 Td (DIAGRAMA ENTIDAD-RELACION / ESTRUCTURA DE BASE DE DATOS BCNF \(db_mednur_equipetrol\)) Tj ET
+0.659 0.902 0.812 rg
+BT /F1 10.5 Tf 28.00 1312.00 Td (Clinica MEDNUR - Sucursal Equipetrol \(Santa Cruz, Bolivia\) | MySQL 8.0 | 17 Tablas Normalizadas BCNF | 22 Llaves Foraneas \(FK\)) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+1292.50 1187.50 m 922.50 852.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1091.50 1017.00 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1095.50 1020.00 Td (N : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+1292.50 1187.50 m 552.50 656.25 l S
+[] 0 d
+1.000 1.000 1.000 rg
+906.50 918.88 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 910.50 921.88 Td (N : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+1292.50 1187.50 m 552.50 843.75 l S
+[] 0 d
+1.000 1.000 1.000 rg
+899.30 1012.63 46.40 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 903.30 1015.63 Td (0..* : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+1292.50 1187.50 m 922.50 1212.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1084.30 1197.00 46.40 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1088.30 1200.00 Td (0..* : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+1292.50 1187.50 m 192.50 1063.75 l S
+[] 0 d
+1.000 1.000 1.000 rg
+726.50 1122.63 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 730.50 1125.63 Td (N : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+922.50 695.00 m 1292.50 1187.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1084.30 938.25 46.40 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1088.30 941.25 Td (0..1 : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+922.50 695.00 m 922.50 1016.25 l S
+[] 0 d
+1.000 1.000 1.000 rg
+906.50 852.63 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 910.50 855.63 Td (N : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+1292.50 930.00 m 1292.50 1187.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1276.50 1055.75 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1280.50 1058.75 Td (1 : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+1292.50 930.00 m 1682.50 1218.75 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1471.50 1071.38 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1475.50 1074.38 Td (N : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+1292.50 930.00 m 1682.50 1062.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1471.50 993.25 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1475.50 996.25 Td (N : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+1292.50 930.00 m 922.50 1212.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1091.50 1068.25 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1095.50 1071.25 Td (N : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+922.50 1016.25 m 922.50 1212.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+906.50 1111.38 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 910.50 1114.38 Td (1 : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+552.50 656.25 m 552.50 843.75 l S
+[] 0 d
+1.000 1.000 1.000 rg
+529.30 747.00 46.40 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 533.30 750.00 Td (1..* : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+192.50 817.50 m 192.50 1063.75 l S
+[] 0 d
+1.000 1.000 1.000 rg
+176.50 937.63 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 180.50 940.63 Td (N : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+552.50 843.75 m 552.50 995.00 l S
+[] 0 d
+1.000 1.000 1.000 rg
+536.50 916.38 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 540.50 919.38 Td (N : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+552.50 843.75 m 552.50 1193.75 l S
+[] 0 d
+1.000 1.000 1.000 rg
+522.10 1015.75 60.80 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 526.10 1018.75 Td (1 : 1 \(ISA\)) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+922.50 1212.50 m 552.50 1193.75 l S
+[] 0 d
+1.000 1.000 1.000 rg
+707.10 1200.13 60.80 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 711.10 1203.13 Td (1 : 1 \(ISA\)) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+1292.50 691.25 m 1292.50 930.00 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1269.30 807.63 46.40 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1273.30 810.63 Td (0..* : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+1292.50 691.25 m 1682.50 937.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1471.50 811.38 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1475.50 814.38 Td (N : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+1292.50 691.25 m 192.50 1063.75 l S
+[] 0 d
+1.000 1.000 1.000 rg
+726.50 874.50 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 730.50 877.50 Td (N : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+192.50 1063.75 m 552.50 1193.75 l S
+[] 0 d
+1.000 1.000 1.000 rg
+356.50 1125.75 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 360.50 1128.75 Td (N : 1) Tj ET
+0.471 0.588 0.686 RG
+1.10 w
+[] 0 d
+192.50 1063.75 m 192.50 1237.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+176.50 1147.63 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 180.50 1150.63 Td (N : 1) Tj ET
+0.878 0.910 0.941 rg
+33.00 1207.00 325.00 55.00 re f
+1.000 1.000 1.000 rg
+0.424 0.204 0.514 RG
+1.20 w
+30.00 1210.00 325.00 55.00 re B
+0.424 0.204 0.514 rg
+30.00 1243.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 38.00 1250.00 Td (rol_usuario) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 37.00 1231.00 Td ([PK] id_rol : int) Tj ET
+BT /F4 8.5 Tf 37.00 1218.50 Td ([UQ] nombre : varchar\(30\)) Tj ET
+0.878 0.910 0.941 rg
+33.00 989.50 325.00 142.50 re f
+1.000 1.000 1.000 rg
+0.424 0.204 0.514 RG
+1.20 w
+30.00 992.50 325.00 142.50 re B
+0.424 0.204 0.514 rg
+30.00 1113.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 38.00 1120.00 Td (usuario) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 37.00 1101.00 Td ([PK] id_usuario : int) Tj ET
+BT /F4 8.5 Tf 37.00 1088.50 Td ([UQ] username : varchar\(50\)) Tj ET
+BT /F4 8.5 Tf 37.00 1076.00 Td (     password_hash : varchar\(255\)) Tj ET
+BT /F4 8.5 Tf 37.00 1063.50 Td (     salt : varchar\(64\)) Tj ET
+BT /F4 8.5 Tf 37.00 1051.00 Td ([FK] id_rol : int) Tj ET
+BT /F4 8.5 Tf 37.00 1038.50 Td ([FK] id_persona : int) Tj ET
+BT /F4 8.5 Tf 37.00 1026.00 Td (     activo : tinyint\(1\)) Tj ET
+BT /F4 8.5 Tf 37.00 1013.50 Td (     ultimo_acceso : datetime) Tj ET
+BT /F4 8.5 Tf 37.00 1001.00 Td (     created_at : datetime) Tj ET
+0.878 0.910 0.941 rg
+33.00 737.00 325.00 155.00 re f
+1.000 1.000 1.000 rg
+0.424 0.204 0.514 RG
+1.20 w
+30.00 740.00 325.00 155.00 re B
+0.424 0.204 0.514 rg
+30.00 873.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 38.00 880.00 Td (log_auditoria) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 37.00 861.00 Td ([PK] id_log : int) Tj ET
+BT /F4 8.5 Tf 37.00 848.50 Td ([FK] id_usuario : int) Tj ET
+BT /F4 8.5 Tf 37.00 836.00 Td (     usuario_responsable : varchar\(50\)) Tj ET
+BT /F4 8.5 Tf 37.00 823.50 Td ([FK] tabla_afectada : varchar\(60\)) Tj ET
+BT /F4 8.5 Tf 37.00 811.00 Td (     operacion : varchar\(10\)) Tj ET
+BT /F4 8.5 Tf 37.00 798.50 Td (     registro_id : int) Tj ET
+BT /F4 8.5 Tf 37.00 786.00 Td (     datos_anteriores : text) Tj ET
+BT /F4 8.5 Tf 37.00 773.50 Td (     datos_nuevos : text) Tj ET
+BT /F4 8.5 Tf 37.00 761.00 Td (     ip_cliente : varchar\(45\)) Tj ET
+BT /F4 8.5 Tf 37.00 748.50 Td (     fecha_hora : datetime) Tj ET
+0.878 0.910 0.941 rg
+393.00 1119.50 325.00 142.50 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+390.00 1122.50 325.00 142.50 re B
+0.059 0.161 0.259 rg
+390.00 1243.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 398.00 1250.00 Td (persona) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 397.00 1231.00 Td ([PK] id_persona : int) Tj ET
+BT /F4 8.5 Tf 397.00 1218.50 Td ([UQ] documento_identidad : varchar\(20\)) Tj ET
+BT /F4 8.5 Tf 397.00 1206.00 Td (     nombres : varchar\(100\)) Tj ET
+BT /F4 8.5 Tf 397.00 1193.50 Td (     apellidos : varchar\(100\)) Tj ET
+BT /F4 8.5 Tf 397.00 1181.00 Td (     fecha_nacimiento : date) Tj ET
+BT /F4 8.5 Tf 397.00 1168.50 Td (     genero : char\(1\)) Tj ET
+BT /F4 8.5 Tf 397.00 1156.00 Td (     telefono : varchar\(30\)) Tj ET
+BT /F4 8.5 Tf 397.00 1143.50 Td (     email : varchar\(100\)) Tj ET
+BT /F4 8.5 Tf 397.00 1131.00 Td (     tipo_persona : varchar\(10\)) Tj ET
+0.878 0.910 0.941 rg
+393.00 952.00 325.00 80.00 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+390.00 955.00 325.00 80.00 re B
+0.059 0.161 0.259 rg
+390.00 1013.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 398.00 1020.00 Td (especialidad) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 397.00 1001.00 Td ([PK] id_especialidad : int) Tj ET
+BT /F4 8.5 Tf 397.00 988.50 Td ([UQ] nombre : varchar\(100\)) Tj ET
+BT /F4 8.5 Tf 397.00 976.00 Td (     descripcion : text) Tj ET
+BT /F4 8.5 Tf 397.00 963.50 Td (     estado : tinyint\(1\)) Tj ET
+0.878 0.910 0.941 rg
+393.00 794.50 325.00 92.50 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+390.00 797.50 325.00 92.50 re B
+0.059 0.161 0.259 rg
+390.00 868.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 398.00 875.00 Td (medico) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 397.00 856.00 Td ([PK] id_persona : int) Tj ET
+BT /F4 8.5 Tf 397.00 843.50 Td ([UQ] matricula_profesional : varchar\(50\)) Tj ET
+BT /F4 8.5 Tf 397.00 831.00 Td (     consultorio : varchar\(50\)) Tj ET
+BT /F4 8.5 Tf 397.00 818.50 Td ([FK] id_especialidad : int) Tj ET
+BT /F4 8.5 Tf 397.00 806.00 Td (     activo : tinyint\(1\)) Tj ET
+0.878 0.910 0.941 rg
+393.00 594.50 325.00 117.50 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+390.00 597.50 325.00 117.50 re B
+0.059 0.161 0.259 rg
+390.00 693.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 398.00 700.00 Td (horario_atencion) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 397.00 681.00 Td ([PK] id_horario : int) Tj ET
+BT /F4 8.5 Tf 397.00 668.50 Td ([FK] id_medico : int) Tj ET
+BT /F4 8.5 Tf 397.00 656.00 Td (     dia_semana : varchar\(12\)) Tj ET
+BT /F4 8.5 Tf 397.00 643.50 Td (     hora_inicio : time) Tj ET
+BT /F4 8.5 Tf 397.00 631.00 Td (     hora_fin : time) Tj ET
+BT /F4 8.5 Tf 397.00 618.50 Td (     duracion_cita_min : int) Tj ET
+BT /F4 8.5 Tf 397.00 606.00 Td (     activo : tinyint\(1\)) Tj ET
+0.878 0.910 0.941 rg
+763.00 1157.00 325.00 105.00 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+760.00 1160.00 325.00 105.00 re B
+0.059 0.161 0.259 rg
+760.00 1243.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 768.00 1250.00 Td (paciente) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 767.00 1231.00 Td ([PK] id_persona : int) Tj ET
+BT /F4 8.5 Tf 767.00 1218.50 Td ([UQ] numero_historia_clinica : varchar\(50\)) Tj ET
+BT /F4 8.5 Tf 767.00 1206.00 Td (     direccion : varchar\(200\)) Tj ET
+BT /F4 8.5 Tf 767.00 1193.50 Td (     contacto_emergencia : varchar\(200\)) Tj ET
+BT /F4 8.5 Tf 767.00 1181.00 Td (     seguro_medico : varchar\(100\)) Tj ET
+BT /F4 8.5 Tf 767.00 1168.50 Td (     activo : tinyint\(1\)) Tj ET
+0.878 0.910 0.941 rg
+763.00 954.50 325.00 117.50 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+760.00 957.50 325.00 117.50 re B
+0.059 0.161 0.259 rg
+760.00 1053.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 768.00 1060.00 Td (historia_clinica) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 767.00 1041.00 Td ([PK] id_historia : int) Tj ET
+BT /F4 8.5 Tf 767.00 1028.50 Td ([UQ] id_paciente : int) Tj ET
+BT /F4 8.5 Tf 767.00 1016.00 Td (     fecha_creacion : datetime) Tj ET
+BT /F4 8.5 Tf 767.00 1003.50 Td (     antecedentes_personales : text) Tj ET
+BT /F4 8.5 Tf 767.00 991.00 Td (     antecedentes_familiares : text) Tj ET
+BT /F4 8.5 Tf 767.00 978.50 Td (     alergias : text) Tj ET
+BT /F4 8.5 Tf 767.00 966.00 Td (     observaciones_generales : text) Tj ET
+0.878 0.910 0.941 rg
+763.00 822.00 325.00 55.00 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+760.00 825.00 325.00 55.00 re B
+0.059 0.161 0.259 rg
+760.00 858.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 768.00 865.00 Td (estado_cita) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 767.00 846.00 Td ([PK] id_estado : int) Tj ET
+BT /F4 8.5 Tf 767.00 833.50 Td ([UQ] nombre : varchar\(20\)) Tj ET
+0.878 0.910 0.941 rg
+763.00 627.00 325.00 130.00 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+760.00 630.00 325.00 130.00 re B
+0.059 0.161 0.259 rg
+760.00 738.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 768.00 745.00 Td (consulta_medica) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 767.00 726.00 Td ([PK] id_consulta : int) Tj ET
+BT /F4 8.5 Tf 767.00 713.50 Td ([UQ] id_cita : int) Tj ET
+BT /F4 8.5 Tf 767.00 701.00 Td ([FK] id_historia_clinica : int) Tj ET
+BT /F4 8.5 Tf 767.00 688.50 Td (     fecha_atencion : datetime) Tj ET
+BT /F4 8.5 Tf 767.00 676.00 Td (     sintomas : text) Tj ET
+BT /F4 8.5 Tf 767.00 663.50 Td (     diagnostico : text) Tj ET
+BT /F4 8.5 Tf 767.00 651.00 Td (     tratamiento_recetado : text) Tj ET
+BT /F4 8.5 Tf 767.00 638.50 Td (     observaciones : text) Tj ET
+0.878 0.910 0.941 rg
+1133.00 1107.00 325.00 155.00 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+1130.00 1110.00 325.00 155.00 re B
+0.059 0.161 0.259 rg
+1130.00 1243.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 1138.00 1250.00 Td (cita) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1137.00 1231.00 Td ([PK] id_cita : int) Tj ET
+BT /F4 8.5 Tf 1137.00 1218.50 Td ([FK] id_paciente : int) Tj ET
+BT /F4 8.5 Tf 1137.00 1206.00 Td ([FK] id_medico : int) Tj ET
+BT /F4 8.5 Tf 1137.00 1193.50 Td ([FK] id_horario : int) Tj ET
+BT /F4 8.5 Tf 1137.00 1181.00 Td ([FK] id_estado : int) Tj ET
+BT /F4 8.5 Tf 1137.00 1168.50 Td ([FK] fecha_cita : date) Tj ET
+BT /F4 8.5 Tf 1137.00 1156.00 Td (     hora_cita : time) Tj ET
+BT /F4 8.5 Tf 1137.00 1143.50 Td (     motivo_consulta : text) Tj ET
+BT /F4 8.5 Tf 1137.00 1131.00 Td (     fecha_registro : datetime) Tj ET
+BT /F4 8.5 Tf 1137.00 1118.50 Td ([FK] registrado_por : int) Tj ET
+0.878 0.910 0.941 rg
+1133.00 862.00 325.00 130.00 re f
+1.000 1.000 1.000 rg
+0.118 0.518 0.286 RG
+1.20 w
+1130.00 865.00 325.00 130.00 re B
+0.118 0.518 0.286 rg
+1130.00 973.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 1138.00 980.00 Td (cuenta_por_cobrar) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1137.00 961.00 Td ([PK] id_cuenta : int) Tj ET
+BT /F4 8.5 Tf 1137.00 948.50 Td ([UQ] id_cita : int) Tj ET
+BT /F4 8.5 Tf 1137.00 936.00 Td ([FK] id_costo : int) Tj ET
+BT /F4 8.5 Tf 1137.00 923.50 Td ([FK] id_paciente : int) Tj ET
+BT /F4 8.5 Tf 1137.00 911.00 Td (     monto_total : decimal\(10,2\)) Tj ET
+BT /F4 8.5 Tf 1137.00 898.50 Td ([FK] saldo_pendiente : decimal\(10,2\)) Tj ET
+BT /F4 8.5 Tf 1137.00 886.00 Td ([FK] id_estado_pago : int) Tj ET
+BT /F4 8.5 Tf 1137.00 873.50 Td (     fecha_emision : datetime) Tj ET
+0.878 0.910 0.941 rg
+1133.00 629.50 325.00 117.50 re f
+1.000 1.000 1.000 rg
+0.118 0.518 0.286 RG
+1.20 w
+1130.00 632.50 325.00 117.50 re B
+0.118 0.518 0.286 rg
+1130.00 728.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 1138.00 735.00 Td (pago) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1137.00 716.00 Td ([PK] id_pago : int) Tj ET
+BT /F4 8.5 Tf 1137.00 703.50 Td ([FK] id_cuenta : int) Tj ET
+BT /F4 8.5 Tf 1137.00 691.00 Td (     monto_pagado : decimal\(10,2\)) Tj ET
+BT /F4 8.5 Tf 1137.00 678.50 Td ([FK] id_metodo_pago : int) Tj ET
+BT /F4 8.5 Tf 1137.00 666.00 Td (     fecha_pago : datetime) Tj ET
+BT /F4 8.5 Tf 1137.00 653.50 Td ([UQ] numero_comprobante : varchar\(100\)) Tj ET
+BT /F4 8.5 Tf 1137.00 641.00 Td ([FK] registrado_por : int) Tj ET
+0.878 0.910 0.941 rg
+1523.00 1169.50 325.00 92.50 re f
+1.000 1.000 1.000 rg
+0.118 0.518 0.286 RG
+1.20 w
+1520.00 1172.50 325.00 92.50 re B
+0.118 0.518 0.286 rg
+1520.00 1243.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 1528.00 1250.00 Td (catalogo_costo) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1527.00 1231.00 Td ([PK] id_costo : int) Tj ET
+BT /F4 8.5 Tf 1527.00 1218.50 Td ([UQ] nombre_concepto : varchar\(150\)) Tj ET
+BT /F4 8.5 Tf 1527.00 1206.00 Td (     monto_base : decimal\(10,2\)) Tj ET
+BT /F4 8.5 Tf 1527.00 1193.50 Td (     descripcion : text) Tj ET
+BT /F4 8.5 Tf 1527.00 1181.00 Td (     estado : tinyint\(1\)) Tj ET
+0.878 0.910 0.941 rg
+1523.00 1032.00 325.00 55.00 re f
+1.000 1.000 1.000 rg
+0.118 0.518 0.286 RG
+1.20 w
+1520.00 1035.00 325.00 55.00 re B
+0.118 0.518 0.286 rg
+1520.00 1068.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 1528.00 1075.00 Td (estado_cuenta) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1527.00 1056.00 Td ([PK] id_estado : int) Tj ET
+BT /F4 8.5 Tf 1527.00 1043.50 Td ([UQ] nombre : varchar\(20\)) Tj ET
+0.878 0.910 0.941 rg
+1523.00 907.00 325.00 55.00 re f
+1.000 1.000 1.000 rg
+0.118 0.518 0.286 RG
+1.20 w
+1520.00 910.00 325.00 55.00 re B
+0.118 0.518 0.286 rg
+1520.00 943.00 325.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 1528.00 950.00 Td (metodo_pago) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1527.00 931.00 Td ([PK] id_metodo : int) Tj ET
+BT /F4 8.5 Tf 1527.00 918.50 Td ([UQ] nombre : varchar\(30\)) Tj ET
+0.957 0.969 0.980 rg
+0.059 0.161 0.259 RG
+1.20 w
+30.00 35.00 1850.00 470.00 re B
+0.059 0.161 0.259 rg
+30.00 479.00 1850.00 26.00 re f
+1.000 1.000 1.000 rg
+BT /F2 11.0 Tf 42.00 488.00 Td (RESUMEN DE RELACIONES \(LLAVES FORANEAS\), CARDINALIDADES Y LEYENDA BCNF) Tj ET
+0.118 0.161 0.231 rg
+BT /F2 9.5 Tf 42.00 459.00 Td (Leyenda de Claves:   [PK] = Llave Primaria    |    [FK] = Llave Foranea    |    [UQ] = Clave Unica / Candidata BCNF) Tj ET
+BT /F1 9.5 Tf 42.00 443.00 Td (Capas por Color:     Morado = Seguridad y Auditoria    |    Azul Marino = Dominio Clinico    |    Verde = Contabilidad y Cobros) Tj ET
+0.059 0.161 0.259 rg
+BT /F2 10.0 Tf 42.00 415.00 Td (Relaciones FK Activas en MySQL \(db_mednur_equipetrol\):) Tj ET
+0.137 0.188 0.251 rg
+BT /F4 9.0 Tf 42.00 397.00 Td (01. cita.id_estado  -->  estado_cita.id_estado   [N : 1]) Tj ET
+BT /F4 9.0 Tf 42.00 381.00 Td (02. cita.id_horario  -->  horario_atencion.id_horario   [N : 1]) Tj ET
+BT /F4 9.0 Tf 42.00 365.00 Td (03. cita.id_medico  -->  medico.id_persona   [0..* : 1]) Tj ET
+BT /F4 9.0 Tf 42.00 349.00 Td (04. cita.id_paciente  -->  paciente.id_persona   [0..* : 1]) Tj ET
+BT /F4 9.0 Tf 42.00 333.00 Td (05. cita.registrado_por  -->  usuario.id_usuario   [N : 1]) Tj ET
+BT /F4 9.0 Tf 42.00 317.00 Td (06. consulta_medica.id_cita  -->  cita.id_cita   [0..1 : 1]) Tj ET
+BT /F4 9.0 Tf 42.00 301.00 Td (07. consulta_medica.id_historia_clinica  -->  historia_clinica.id_historia   [N : 1]) Tj ET
+BT /F4 9.0 Tf 42.00 285.00 Td (08. cuenta_por_cobrar.id_cita  -->  cita.id_cita   [1 : 1]) Tj ET
+BT /F4 9.0 Tf 42.00 269.00 Td (09. cuenta_por_cobrar.id_costo  -->  catalogo_costo.id_costo   [N : 1]) Tj ET
+BT /F4 9.0 Tf 42.00 253.00 Td (10. cuenta_por_cobrar.id_estado_pago  -->  estado_cuenta.id_estado   [N : 1]) Tj ET
+BT /F4 9.0 Tf 42.00 237.00 Td (11. cuenta_por_cobrar.id_paciente  -->  paciente.id_persona   [N : 1]) Tj ET
+BT /F4 9.0 Tf 960.00 397.00 Td (12. historia_clinica.id_paciente  -->  paciente.id_persona   [1 : 1]) Tj ET
+BT /F4 9.0 Tf 960.00 381.00 Td (13. horario_atencion.id_medico  -->  medico.id_persona   [1..* : 1]) Tj ET
+BT /F4 9.0 Tf 960.00 365.00 Td (14. log_auditoria.id_usuario  -->  usuario.id_usuario   [N : 1]) Tj ET
+BT /F4 9.0 Tf 960.00 349.00 Td (15. medico.id_especialidad  -->  especialidad.id_especialidad   [N : 1]) Tj ET
+BT /F4 9.0 Tf 960.00 333.00 Td (16. medico.id_persona  -->  persona.id_persona   [1 : 1 \(ISA\)]) Tj ET
+BT /F4 9.0 Tf 960.00 317.00 Td (17. paciente.id_persona  -->  persona.id_persona   [1 : 1 \(ISA\)]) Tj ET
+BT /F4 9.0 Tf 960.00 301.00 Td (18. pago.id_cuenta  -->  cuenta_por_cobrar.id_cuenta   [0..* : 1]) Tj ET
+BT /F4 9.0 Tf 960.00 285.00 Td (19. pago.id_metodo_pago  -->  metodo_pago.id_metodo   [N : 1]) Tj ET
+BT /F4 9.0 Tf 960.00 269.00 Td (20. pago.registrado_por  -->  usuario.id_usuario   [N : 1]) Tj ET
+BT /F4 9.0 Tf 960.00 253.00 Td (21. usuario.id_persona  -->  persona.id_persona   [N : 1]) Tj ET
+BT /F4 9.0 Tf 960.00 237.00 Td (22. usuario.id_rol  -->  rol_usuario.id_rol   [N : 1]) Tj ET
+
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000279 00000 n 
+0000000376 00000 n 
+0000000478 00000 n 
+0000000583 00000 n 
+0000000678 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+20366
+%%EOF

@@ -1,0 +1,220 @@
+@startuml
+' Configuración visual
+skinparam classAttributeIconSize 0
+skinparam monochrome false
+skinparam shadowing true
+skinparam packageStyle rectangle
+skinparam roundcorner 8
+
+title Diagrama de Clases - Sistema de Gestión de Citas Médicas (Integrado con Contabilidad)
+
+package "Capa de Seguridad y Auditoría" {
+    enum RolUsuario {
+        ADMINISTRADOR
+        RECEPCION
+        MEDICO
+    }
+
+    class Usuario {
+- id_usuario: int
+- username: String
+- password_hash: String
+- rol: RolUsuario
+- activo: boolean
+        + autenticar(password: String): boolean
+        + cambiarPassword(nuevoPassword: String): void
+    }
+
+    class LogAuditoria {
+- id_log: int
+- tabla_afectada: String
+- operacion: String
+- usuario_responsable: String
+- fecha_hora: DateTime
+- datos_anteriores: String
+- datos_nuevos: String
+        + registrarLog(): void
+    }
+}
+
+package "Capa de Dominio (Entidades de Negocio)" {
+    
+    abstract class Persona {
+        # id_persona: int
+        # documento_identidad: String
+        # nombres: String
+        # apellidos: String
+        # telefono: String
+        # email: String
+        # fecha_nacimiento: Date
+        # genero: String
+        + getNombreCompleto(): String
+        + calcularEdad(): int
+    }
+
+    class Paciente {
+- numero_historia_clinica: String
+- direccion: String
+- contacto_emergencia: String
+        + getHistorialCitas(): List<Cita>
+    }
+
+    class Medico {
+- matricula_profesional: String
+- consultorio: String
+        + consultarDisponibilidad(fecha: Date, hora: Time): boolean
+    }
+
+    class Especialidad {
+- id_especialidad: int
+- nombre: String
+- descripcion: String
+- estado: boolean
+        + listarMedicos(): List<Medico>
+    }
+
+    class HorarioAtencion {
+- id_horario: int
+- dia_semana: String
+- hora_inicio: Time
+- hora_fin: Time
+- duracion_cita_min: int
+        + esHorarioValido(hora: Time): boolean
+    }
+
+    enum EstadoCita {
+        PROGRAMADA
+        CONFIRMADA
+        ATENDIDA
+        CANCELADA
+        NO_ASISTIO
+    }
+
+    class Cita {
+- id_cita: int
+- fecha: Date
+- hora: Time
+- motivo_consulta: String
+- estado: EstadoCita
+- fecha_registro: DateTime
+        + validarFechaFutura(): boolean
+        + cambiarEstado(nuevoEstado: EstadoCita): void
+        + cancelar(motivo: String): void
+    }
+
+    class ConsultaMedica {
+- id_consulta: int
+- fecha_atencion: DateTime
+- sintomas: String
+- diagnostico: String
+- tratamiento_recetado: String
+- observaciones: String
+        + emitirReceta(): String
+    }
+}
+
+package "Capa de Contabilidad y Cobros" {
+    class CatalogoCosto {
+- id_costo: int
+- nombre_concepto: String
+- monto_base: double
+- estado: boolean
+        + obtenerTarifa(): double
+    }
+
+    enum EstadoCuenta {
+        PENDIENTE
+        PAGADO_PARCIAL
+        PAGADO
+        ANULADO
+    }
+
+    enum MetodoPago {
+        EFECTIVO
+        TARJETA_DEBITO
+        TARJETA_CREDITO
+        TRANSFERENCIA
+        SEGURO_MEDICO
+    }
+
+    class CuentaPorCobrar {
+- id_cuenta: int
+- monto_total: double
+- saldo_pendiente: double
+- estado_pago: EstadoCuenta
+- fecha_emision: DateTime
+        + calcularSaldo(): double
+        + registrarCobro(monto: double): boolean
+    }
+
+    class Pago {
+- id_pago: int
+- monto_pagado: double
+- metodo_pago: MetodoPago
+- fecha_pago: DateTime
+- numero_comprobante: String
+        + generarRecibo(): String
+    }
+}
+
+package "Capa de Servicios y Controladores" {
+    class CitaService {
+        + agendarCita(idPaciente: int, idMedico: int, fecha: Date, hora: Time, motivo: String): boolean
+        + verificarSolapamientoHorario(idMedico: int, fecha: Date, hora: Time): boolean
+        + reprogramarCita(idCita: int, nuevaFecha: Date, nuevaHora: Time): boolean
+        + cancelarCita(idCita: int, motivo: String): boolean
+        + listarCitasPorFiltros(filtros: Map): List<Cita>
+    }
+
+    class DashboardService {
+        + obtenerDistribucionPorSexo(): Map<String, int>
+        + obtenerCitasPorEspecialidad(): Map<String, int>
+        + obtenerDistribucionRangosEdad(): Map<String, int>
+        + obtenerMedicosMasConsultados(topN: int): Map<String, int>
+        + obtenerAtencionesPorMes(anio: int): Map<String, int>
+    }
+
+    class ConexionBD <<Singleton>> {
+- {static} instancia: ConexionBD
+- host: String
+- user: String
+- password: String
+- database: String
+- conexion: Connection
+- ConexionBD()
+        + {static} getInstancia(): ConexionBD
+        + conectar(): Connection
+        + desconectar(): void
+        + ejecutarConsulta(sql: String, params: List): ResultSet
+        + ejecutarActualizacion(sql: String, params: List): int
+    }
+}
+
+' Relaciones de Herencia
+Persona <|-- Paciente
+Persona <|-- Medico
+
+' Relaciones de Entidades (Dominio)
+Medico "1" *-- "1..*" HorarioAtencion : define
+Medico "N" --> "1" Especialidad : pertenece a
+Paciente "1" -- "0..*" Cita : solicita
+Medico "1" -- "0..*" Cita : atiende
+Cita "1" -- "0..1" ConsultaMedica : genera resultado
+
+' Relaciones con la Capa de Contabilidad y Cobros
+Cita "1" -- "1" CuentaPorCobrar : genera cargo >
+CatalogoCosto "1" -- "0..*" CuentaPorCobrar : define tarifa para >
+CuentaPorCobrar "1" *-- "0..*" Pago : registra abonos >
+Paciente "1" -- "0..*" CuentaPorCobrar : asume deuda >
+
+' Relaciones con Seguridad y Auditoría
+Usuario ..> RolUsuario : tiene
+Usuario "0..1" -- "1" Persona : está vinculado a
+Cita ..> LogAuditoria : genera disparador de auditoría
+
+' Relaciones de Capa de Servicio
+CitaService ..> Cita : gestiona
+CitaService ..> HorarioAtencion : valida
+CitaService ..> ConexionBD : consulta / persiste
+DashboardService ..> ConexionBD : ejecuta consultas estadísticas
+@enduml

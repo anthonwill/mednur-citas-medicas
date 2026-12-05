@@ -1,0 +1,877 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1920 1360] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R /F4 7 0 R >> >> /Contents 8 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Length 28312 >>
+stream
+0.980 0.988 1.000 rg
+0.00 0.00 1920.00 1360.00 re f
+0.059 0.161 0.259 rg
+0.00 1298.00 1920.00 62.00 re f
+0.898 0.722 0.043 rg
+0.00 1294.00 1920.00 4.00 re f
+1.000 1.000 1.000 rg
+BT /F2 16.0 Tf 28.00 1332.00 Td (DIAGRAMA DE CLASES COMPLETO - SISTEMA DE GESTION DE CITAS MEDICAS Y CONTABILIDAD \(MEDNUR\)) Tj ET
+0.659 0.902 0.812 rg
+BT /F1 10.5 Tf 28.00 1312.00 Td (Clinica MEDNUR - Sucursal Equipetrol \(Santa Cruz de la Sierra, Bolivia\) | Arquitectura MVC / Capas: Model, DAO, Service, UI, Util) Tj ET
+0.973 0.953 0.988 rg
+0.424 0.204 0.514 RG
+1.40 w
+24.00 713.00 340.00 565.00 re B
+0.424 0.204 0.514 rg
+BT /F2 10.0 Tf 34.00 1262.00 Td (PAQUETE 1: Seguridad y Auditoria \(model / enums\)) Tj ET
+0.941 0.969 0.992 rg
+0.059 0.161 0.259 RG
+1.40 w
+384.00 463.00 740.00 815.00 re B
+0.059 0.161 0.259 rg
+BT /F2 10.0 Tf 394.00 1262.00 Td (PAQUETE 2: Dominio - Entidades de Negocio \(model\)) Tj ET
+0.933 0.980 0.957 rg
+0.118 0.518 0.286 RG
+1.40 w
+1144.00 658.00 420.00 620.00 re B
+0.118 0.518 0.286 rg
+BT /F2 10.0 Tf 1154.00 1262.00 Td (PAQUETE 3: Contabilidad y Cobros \(model / enums\)) Tj ET
+0.925 0.976 0.980 rg
+0.078 0.569 0.608 RG
+1.40 w
+24.00 25.00 1100.00 420.00 re B
+0.078 0.569 0.608 rg
+BT /F2 10.0 Tf 34.00 429.00 Td (PAQUETE 4: Servicios, DAOs y Persistencia \(service / dao\)) Tj ET
+1.000 0.984 0.933 rg
+0.718 0.525 0.043 RG
+1.40 w
+1144.00 25.00 752.00 615.00 re B
+0.718 0.525 0.043 rg
+BT /F2 10.0 Tf 1154.00 624.00 Td (PAQUETE 5: Interfaz Grafica Swing + JFreeChart \(ui / panels\)) Tj ET
+0.957 0.965 0.980 rg
+0.204 0.286 0.369 RG
+1.40 w
+1584.00 658.00 312.00 620.00 re B
+0.204 0.286 0.369 rg
+BT /F2 10.0 Tf 1594.00 1262.00 Td (PAQUETE 6: Utilidades y Singleton JDBC \(util\)) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[] 0 d
+550.00 994.75 m 735.00 1165.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+624.10 1077.13 36.80 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 628.10 1080.13 Td (hereda) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[] 0 d
+910.00 988.50 m 735.00 1165.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+804.10 1074.00 36.80 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 808.10 1077.00 Td (hereda) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[] 0 d
+550.00 994.75 m 535.00 839.75 l S
+[] 0 d
+1.000 1.000 1.000 rg
+526.50 914.25 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 530.50 917.25 Td (N : 1) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[] 0 d
+550.00 994.75 m 535.00 693.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+514.50 841.13 56.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 518.50 844.13 Td (1 *-- 1..*) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[] 0 d
+910.00 988.50 m 890.00 801.00 l S
+[] 0 d
+1.000 1.000 1.000 rg
+876.80 891.75 46.40 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 880.80 894.75 Td (1 : 0..*) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[] 0 d
+550.00 994.75 m 890.00 801.00 l S
+[] 0 d
+1.000 1.000 1.000 rg
+696.80 894.88 46.40 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 700.80 897.88 Td (1 : 0..*) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[] 0 d
+890.00 801.00 m 988.00 598.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+915.80 696.75 46.40 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 919.80 699.75 Td (1 : 0..1) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[] 0 d
+910.00 988.50 m 740.00 576.25 l S
+[] 0 d
+1.000 1.000 1.000 rg
+809.00 779.38 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 813.00 782.38 Td (1 : 1) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[] 0 d
+890.00 801.00 m 1279.00 1031.00 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1054.10 913.00 60.80 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1058.10 916.00 Td (1 : 1 cargo) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[] 0 d
+1279.00 1199.75 m 1279.00 1031.00 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1255.80 1112.38 46.40 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1259.80 1115.38 Td (1 : 0..*) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[] 0 d
+1279.00 1031.00 m 1304.00 827.25 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1263.50 926.13 56.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1267.50 929.13 Td (1 *-- 0..*) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[5 4] 0 d
+192.00 1059.75 m 187.00 1199.00 l S
+[] 0 d
+1.000 1.000 1.000 rg
+173.50 1126.38 32.00 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 177.50 1129.38 Td (tiene) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[] 0 d
+192.00 1059.75 m 735.00 1165.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+440.30 1109.63 46.40 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 444.30 1112.63 Td (0..1 : 1) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[5 4] 0 d
+890.00 801.00 m 192.00 859.75 l S
+[] 0 d
+1.000 1.000 1.000 rg
+520.20 827.38 41.60 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 524.20 830.38 Td (trigger) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[5 4] 0 d
+207.00 348.50 m 929.50 342.25 l S
+[] 0 d
+1.000 1.000 1.000 rg
+557.05 342.38 22.40 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 561.05 345.38 Td (usa) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[5 4] 0 d
+562.00 188.50 m 929.50 342.25 l S
+[] 0 d
+1.000 1.000 1.000 rg
+734.55 262.38 22.40 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 738.55 265.38 Td (usa) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[5 4] 0 d
+929.50 342.25 m 1740.00 1182.25 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1321.15 759.25 27.20 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1325.15 762.25 Td (JDBC) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[5 4] 0 d
+1701.50 556.00 m 562.00 352.50 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1120.55 451.25 22.40 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1124.55 454.25 Td (SQL) Tj ET
+0.353 0.412 0.471 RG
+1.10 w
+[5 4] 0 d
+1701.50 386.00 m 929.50 342.25 l S
+[] 0 d
+1.000 1.000 1.000 rg
+1304.30 361.13 22.40 12.00 re f
+0.176 0.235 0.294 rg
+BT /F2 8.0 Tf 1308.30 364.13 Td (SQL) Tj ET
+0.878 0.910 0.941 rg
+45.00 1147.00 290.00 98.00 re f
+1.000 1.000 1.000 rg
+0.424 0.204 0.514 RG
+1.20 w
+42.00 1150.00 290.00 98.00 re B
+0.424 0.204 0.514 rg
+42.00 1216.00 290.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 50.00 1237.00 Td (<<enum>>) Tj ET
+BT /F2 10.5 Tf 50.00 1223.00 Td (RolUsuario) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 49.00 1204.00 Td (ADMINISTRADOR) Tj ET
+BT /F4 8.5 Tf 49.00 1191.50 Td (RECEPCION) Tj ET
+BT /F4 8.5 Tf 49.00 1179.00 Td (MEDICO) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+42.00 1174.50 m 332.00 1174.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 49.00 1164.50 Td (+ fromString\(nombre: String\): RolUsuario) Tj ET
+0.878 0.910 0.941 rg
+45.00 981.50 300.00 150.50 re f
+1.000 1.000 1.000 rg
+0.424 0.204 0.514 RG
+1.20 w
+42.00 984.50 300.00 150.50 re B
+0.424 0.204 0.514 rg
+42.00 1113.00 300.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 50.00 1120.00 Td (Usuario) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 49.00 1101.00 Td (- idUsuario: int) Tj ET
+BT /F4 8.5 Tf 49.00 1088.50 Td (- username: String) Tj ET
+BT /F4 8.5 Tf 49.00 1076.00 Td (- passwordHash: String) Tj ET
+BT /F4 8.5 Tf 49.00 1063.50 Td (- salt: String) Tj ET
+BT /F4 8.5 Tf 49.00 1051.00 Td (- rol: RolUsuario) Tj ET
+BT /F4 8.5 Tf 49.00 1038.50 Td (- idPersona: Integer) Tj ET
+BT /F4 8.5 Tf 49.00 1026.00 Td (- activo: boolean) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+42.00 1021.50 m 342.00 1021.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 49.00 1011.50 Td (+ autenticar\(password: String\): boolean) Tj ET
+BT /F4 8.5 Tf 49.00 999.00 Td (+ cambiarPassword\(hash: String\): void) Tj ET
+0.878 0.910 0.941 rg
+45.00 781.50 300.00 150.50 re f
+1.000 1.000 1.000 rg
+0.424 0.204 0.514 RG
+1.20 w
+42.00 784.50 300.00 150.50 re B
+0.424 0.204 0.514 rg
+42.00 913.00 300.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 50.00 920.00 Td (LogAuditoria) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 49.00 901.00 Td (- idLog: int) Tj ET
+BT /F4 8.5 Tf 49.00 888.50 Td (- idUsuario: Integer) Tj ET
+BT /F4 8.5 Tf 49.00 876.00 Td (- usuarioResponsable: String) Tj ET
+BT /F4 8.5 Tf 49.00 863.50 Td (- tablaAfectada: String) Tj ET
+BT /F4 8.5 Tf 49.00 851.00 Td (- operacion: String) Tj ET
+BT /F4 8.5 Tf 49.00 838.50 Td (- registroId: Integer) Tj ET
+BT /F4 8.5 Tf 49.00 826.00 Td (- datosAnteriores / datosNuevos: String) Tj ET
+BT /F4 8.5 Tf 49.00 813.50 Td (- fechaHora: LocalDateTime) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+42.00 809.00 m 342.00 809.00 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 49.00 799.00 Td (+ registrarLog\(\): void) Tj ET
+0.878 0.910 0.941 rg
+578.00 1076.00 320.00 173.00 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+575.00 1079.00 320.00 173.00 re B
+0.059 0.161 0.259 rg
+575.00 1220.00 320.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 583.00 1241.00 Td (<<abstract>>) Tj ET
+BT /F2 10.5 Tf 583.00 1227.00 Td (Persona) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 582.00 1208.00 Td (# idPersona: int) Tj ET
+BT /F4 8.5 Tf 582.00 1195.50 Td (# documentoIdentidad: String) Tj ET
+BT /F4 8.5 Tf 582.00 1183.00 Td (# nombres: String) Tj ET
+BT /F4 8.5 Tf 582.00 1170.50 Td (# apellidos: String) Tj ET
+BT /F4 8.5 Tf 582.00 1158.00 Td (# telefono: String) Tj ET
+BT /F4 8.5 Tf 582.00 1145.50 Td (# email: String) Tj ET
+BT /F4 8.5 Tf 582.00 1133.00 Td (# fechaNacimiento: LocalDate) Tj ET
+BT /F4 8.5 Tf 582.00 1120.50 Td (# genero: String) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+575.00 1116.00 m 895.00 1116.00 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 582.00 1106.00 Td (+ getNombreCompleto\(\): String) Tj ET
+BT /F4 8.5 Tf 582.00 1093.50 Td (+ calcularEdad\(\): int) Tj ET
+0.878 0.910 0.941 rg
+408.00 941.50 290.00 100.50 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+405.00 944.50 290.00 100.50 re B
+0.059 0.161 0.259 rg
+405.00 1023.00 290.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 413.00 1030.00 Td (Medico) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 412.00 1011.00 Td (- matriculaProfesional: String) Tj ET
+BT /F4 8.5 Tf 412.00 998.50 Td (- consultorio: String) Tj ET
+BT /F4 8.5 Tf 412.00 986.00 Td (- idEspecialidad: int) Tj ET
+BT /F4 8.5 Tf 412.00 973.50 Td (- activo: boolean) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+405.00 969.00 m 695.00 969.00 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 412.00 959.00 Td (+ consultarDisponibilidad\(f, h\): boolean) Tj ET
+0.878 0.910 0.941 rg
+743.00 929.00 340.00 113.00 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+740.00 932.00 340.00 113.00 re B
+0.059 0.161 0.259 rg
+740.00 1023.00 340.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 748.00 1030.00 Td (Paciente) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 747.00 1011.00 Td (- numeroHistoriaClinica: String) Tj ET
+BT /F4 8.5 Tf 747.00 998.50 Td (- direccion: String) Tj ET
+BT /F4 8.5 Tf 747.00 986.00 Td (- contactoEmergencia: String) Tj ET
+BT /F4 8.5 Tf 747.00 973.50 Td (- seguroMedico: String) Tj ET
+BT /F4 8.5 Tf 747.00 961.00 Td (- activo: boolean) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+740.00 956.50 m 1080.00 956.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 747.00 946.50 Td (+ getHistorialCitas\(\): List<Cita>) Tj ET
+0.878 0.910 0.941 rg
+408.00 786.50 260.00 100.50 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+405.00 789.50 260.00 100.50 re B
+0.059 0.161 0.259 rg
+405.00 868.00 260.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 413.00 875.00 Td (Especialidad) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 412.00 856.00 Td (- idEspecialidad: int) Tj ET
+BT /F4 8.5 Tf 412.00 843.50 Td (- nombre: String) Tj ET
+BT /F4 8.5 Tf 412.00 831.00 Td (- descripcion: String) Tj ET
+BT /F4 8.5 Tf 412.00 818.50 Td (- estado: boolean) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+405.00 814.00 m 665.00 814.00 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 412.00 804.00 Td (+ listarMedicos\(\): List<Medico>) Tj ET
+0.878 0.910 0.941 rg
+408.00 634.00 260.00 113.00 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+405.00 637.00 260.00 113.00 re B
+0.059 0.161 0.259 rg
+405.00 728.00 260.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 413.00 735.00 Td (HorarioAtencion) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 412.00 716.00 Td (- idHorario: int) Tj ET
+BT /F4 8.5 Tf 412.00 703.50 Td (- idMedico: int) Tj ET
+BT /F4 8.5 Tf 412.00 691.00 Td (- diaSemana: String) Tj ET
+BT /F4 8.5 Tf 412.00 678.50 Td (- horaInicio / horaFin: LocalTime) Tj ET
+BT /F4 8.5 Tf 412.00 666.00 Td (- duracionCitaMin: int) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+405.00 661.50 m 665.00 661.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 412.00 651.50 Td (+ esHorarioValido\(hora: LocalTime\): bool) Tj ET
+0.878 0.910 0.941 rg
+408.00 514.50 200.00 77.50 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+405.00 517.50 200.00 77.50 re B
+0.059 0.161 0.259 rg
+405.00 563.00 200.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 413.00 584.00 Td (<<enum>>) Tj ET
+BT /F2 10.5 Tf 413.00 570.00 Td (EstadoCita) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 412.00 551.00 Td (PROGRAMADA | CONFIRMADA) Tj ET
+BT /F4 8.5 Tf 412.00 538.50 Td (ATENDIDA | CANCELADA) Tj ET
+BT /F4 8.5 Tf 412.00 526.00 Td (NO_ASISTIO) Tj ET
+0.878 0.910 0.941 rg
+703.00 704.00 380.00 188.00 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+700.00 707.00 380.00 188.00 re B
+0.059 0.161 0.259 rg
+700.00 873.00 380.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 708.00 880.00 Td (Cita) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 707.00 861.00 Td (- idCita: int) Tj ET
+BT /F4 8.5 Tf 707.00 848.50 Td (- idPaciente: int) Tj ET
+BT /F4 8.5 Tf 707.00 836.00 Td (- idMedico: int) Tj ET
+BT /F4 8.5 Tf 707.00 823.50 Td (- idHorario: Integer) Tj ET
+BT /F4 8.5 Tf 707.00 811.00 Td (- estado: EstadoCita) Tj ET
+BT /F4 8.5 Tf 707.00 798.50 Td (- fecha: LocalDate) Tj ET
+BT /F4 8.5 Tf 707.00 786.00 Td (- hora: LocalTime) Tj ET
+BT /F4 8.5 Tf 707.00 773.50 Td (- motivoConsulta: String) Tj ET
+BT /F4 8.5 Tf 707.00 761.00 Td (- fechaRegistro: LocalDateTime) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+700.00 756.50 m 1080.00 756.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 707.00 746.50 Td (+ validarFechaFutura\(\): boolean) Tj ET
+BT /F4 8.5 Tf 707.00 734.00 Td (+ cambiarEstado\(e: EstadoCita\): void) Tj ET
+BT /F4 8.5 Tf 707.00 721.50 Td (+ cancelar\(motivo: String\): void) Tj ET
+0.878 0.910 0.941 rg
+633.00 534.50 220.00 77.50 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+630.00 537.50 220.00 77.50 re B
+0.059 0.161 0.259 rg
+630.00 583.00 220.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 638.00 604.00 Td (<<BCNF>>) Tj ET
+BT /F2 10.5 Tf 638.00 590.00 Td (HistoriaClinica) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 637.00 571.00 Td (- idHistoria: int) Tj ET
+BT /F4 8.5 Tf 637.00 558.50 Td (- idPaciente: int \(UQ\)) Tj ET
+BT /F4 8.5 Tf 637.00 546.00 Td (- antecedentes / alergias) Tj ET
+0.878 0.910 0.941 rg
+871.00 539.00 240.00 113.00 re f
+1.000 1.000 1.000 rg
+0.059 0.161 0.259 RG
+1.20 w
+868.00 542.00 240.00 113.00 re B
+0.059 0.161 0.259 rg
+868.00 633.00 240.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 876.00 640.00 Td (ConsultaMedica) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 875.00 621.00 Td (- idConsulta: int) Tj ET
+BT /F4 8.5 Tf 875.00 608.50 Td (- idCita: int \(UQ\)) Tj ET
+BT /F4 8.5 Tf 875.00 596.00 Td (- idHistoriaClinica: int) Tj ET
+BT /F4 8.5 Tf 875.00 583.50 Td (- sintomas / diagnostico) Tj ET
+BT /F4 8.5 Tf 875.00 571.00 Td (- tratamientoRecetado) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+868.00 566.50 m 1108.00 566.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 875.00 556.50 Td (+ emitirReceta\(\): String) Tj ET
+0.878 0.910 0.941 rg
+1167.00 1146.50 230.00 100.50 re f
+1.000 1.000 1.000 rg
+0.118 0.518 0.286 RG
+1.20 w
+1164.00 1149.50 230.00 100.50 re B
+0.118 0.518 0.286 rg
+1164.00 1228.00 230.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 1172.00 1235.00 Td (CatalogoCosto) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1171.00 1216.00 Td (- idCosto: int) Tj ET
+BT /F4 8.5 Tf 1171.00 1203.50 Td (- nombreConcepto: String) Tj ET
+BT /F4 8.5 Tf 1171.00 1191.00 Td (- montoBase: double) Tj ET
+BT /F4 8.5 Tf 1171.00 1178.50 Td (- estado: boolean) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+1164.00 1174.00 m 1394.00 1174.00 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 1171.00 1164.00 Td (+ obtenerTarifa\(\): double) Tj ET
+0.878 0.910 0.941 rg
+1413.00 1157.00 140.00 90.00 re f
+1.000 1.000 1.000 rg
+0.118 0.518 0.286 RG
+1.20 w
+1410.00 1160.00 140.00 90.00 re B
+0.118 0.518 0.286 rg
+1410.00 1218.00 140.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 1418.00 1239.00 Td (<<enum>>) Tj ET
+BT /F2 10.5 Tf 1418.00 1225.00 Td (EstadoCuenta) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1417.00 1206.00 Td (PENDIENTE) Tj ET
+BT /F4 8.5 Tf 1417.00 1193.50 Td (PAGADO_PARCIAL) Tj ET
+BT /F4 8.5 Tf 1417.00 1181.00 Td (PAGADO) Tj ET
+BT /F4 8.5 Tf 1417.00 1168.50 Td (ANULADO) Tj ET
+0.878 0.910 0.941 rg
+1413.00 1024.50 140.00 102.50 re f
+1.000 1.000 1.000 rg
+0.118 0.518 0.286 RG
+1.20 w
+1410.00 1027.50 140.00 102.50 re B
+0.118 0.518 0.286 rg
+1410.00 1098.00 140.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 1418.00 1119.00 Td (<<enum>>) Tj ET
+BT /F2 10.5 Tf 1418.00 1105.00 Td (MetodoPago) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1417.00 1086.00 Td (EFECTIVO) Tj ET
+BT /F4 8.5 Tf 1417.00 1073.50 Td (TARJETA_DEBITO) Tj ET
+BT /F4 8.5 Tf 1417.00 1061.00 Td (TARJETA_CREDITO) Tj ET
+BT /F4 8.5 Tf 1417.00 1048.50 Td (TRANSFERENCIA) Tj ET
+BT /F4 8.5 Tf 1417.00 1036.00 Td (SEGURO_MEDICO) Tj ET
+0.878 0.910 0.941 rg
+1167.00 959.00 230.00 138.00 re f
+1.000 1.000 1.000 rg
+0.118 0.518 0.286 RG
+1.20 w
+1164.00 962.00 230.00 138.00 re B
+0.118 0.518 0.286 rg
+1164.00 1078.00 230.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 1172.00 1085.00 Td (CuentaPorCobrar) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1171.00 1066.00 Td (- idCuenta: int) Tj ET
+BT /F4 8.5 Tf 1171.00 1053.50 Td (- idCita: int \(UQ\)) Tj ET
+BT /F4 8.5 Tf 1171.00 1041.00 Td (- idCosto / idPaciente: int) Tj ET
+BT /F4 8.5 Tf 1171.00 1028.50 Td (- montoTotal: double) Tj ET
+BT /F4 8.5 Tf 1171.00 1016.00 Td (- saldoPendiente: double) Tj ET
+BT /F4 8.5 Tf 1171.00 1003.50 Td (- estadoPago: EstadoCuenta) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+1164.00 999.00 m 1394.00 999.00 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 1171.00 989.00 Td (+ calcularSaldo\(\): double) Tj ET
+BT /F4 8.5 Tf 1171.00 976.50 Td (+ registrarCobro\(m: double\): bool) Tj ET
+0.878 0.910 0.941 rg
+1167.00 761.50 280.00 125.50 re f
+1.000 1.000 1.000 rg
+0.118 0.518 0.286 RG
+1.20 w
+1164.00 764.50 280.00 125.50 re B
+0.118 0.518 0.286 rg
+1164.00 868.00 280.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 1172.00 875.00 Td (Pago) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1171.00 856.00 Td (- idPago: int) Tj ET
+BT /F4 8.5 Tf 1171.00 843.50 Td (- idCuenta: int) Tj ET
+BT /F4 8.5 Tf 1171.00 831.00 Td (- montoPagado: double) Tj ET
+BT /F4 8.5 Tf 1171.00 818.50 Td (- metodoPago: MetodoPago) Tj ET
+BT /F4 8.5 Tf 1171.00 806.00 Td (- fechaPago: LocalDateTime) Tj ET
+BT /F4 8.5 Tf 1171.00 793.50 Td (- numeroComprobante: String) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+1164.00 789.00 m 1444.00 789.00 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 1171.00 779.00 Td (+ generarRecibo\(\): String) Tj ET
+0.878 0.910 0.941 rg
+1603.00 1111.50 280.00 135.50 re f
+1.000 1.000 1.000 rg
+0.204 0.286 0.369 RG
+1.20 w
+1600.00 1114.50 280.00 135.50 re B
+0.204 0.286 0.369 rg
+1600.00 1218.00 280.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 1608.00 1239.00 Td (<<Singleton>>) Tj ET
+BT /F2 10.5 Tf 1608.00 1225.00 Td (ConexionBD) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1607.00 1206.00 Td (- {static} instancia: ConexionBD) Tj ET
+BT /F4 8.5 Tf 1607.00 1193.50 Td (- HOST / PORT / DATABASE) Tj ET
+BT /F4 8.5 Tf 1607.00 1181.00 Td (- conexion: Connection) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+1600.00 1176.50 m 1880.00 1176.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 1607.00 1166.50 Td (+ {static} getInstancia\(\): ConexionBD) Tj ET
+BT /F4 8.5 Tf 1607.00 1154.00 Td (+ conectar\(\) / desconectar\(\)) Tj ET
+BT /F4 8.5 Tf 1607.00 1141.50 Td (+ iniciarTransaccion\(\)) Tj ET
+BT /F4 8.5 Tf 1607.00 1129.00 Td (+ commit\(\) / rollback\(\)) Tj ET
+0.878 0.910 0.941 rg
+1603.00 974.00 280.00 88.00 re f
+1.000 1.000 1.000 rg
+0.204 0.286 0.369 RG
+1.20 w
+1600.00 977.00 280.00 88.00 re B
+0.204 0.286 0.369 rg
+1600.00 1043.00 280.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 1608.00 1050.00 Td (PasswordUtils) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1607.00 1031.00 Td (- RANDOM: SecureRandom) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+1600.00 1026.50 m 1880.00 1026.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 1607.00 1016.50 Td (+ generarSalt\(\): String) Tj ET
+BT /F4 8.5 Tf 1607.00 1004.00 Td (+ hashPassword\(p, s\): String) Tj ET
+BT /F4 8.5 Tf 1607.00 991.50 Td (+ verificarPassword\(p, s, h\): bool) Tj ET
+0.878 0.910 0.941 rg
+1603.00 839.00 280.00 98.00 re f
+1.000 1.000 1.000 rg
+0.204 0.286 0.369 RG
+1.20 w
+1600.00 842.00 280.00 98.00 re B
+0.204 0.286 0.369 rg
+1600.00 908.00 280.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 1608.00 929.00 Td (<<Singleton>>) Tj ET
+BT /F2 10.5 Tf 1608.00 915.00 Td (SessionManager) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1607.00 896.00 Td (- usuarioActivo: Usuario) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+1600.00 891.50 m 1880.00 891.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 1607.00 881.50 Td (+ iniciarSesion\(u: Usuario\): void) Tj ET
+BT /F4 8.5 Tf 1607.00 869.00 Td (+ cerrarSesion\(\): void) Tj ET
+BT /F4 8.5 Tf 1607.00 856.50 Td (+ tieneRol\(r: RolUsuario\): bool) Tj ET
+0.878 0.910 0.941 rg
+1603.00 721.50 280.00 75.50 re f
+1.000 1.000 1.000 rg
+0.204 0.286 0.369 RG
+1.20 w
+1600.00 724.50 280.00 75.50 re B
+0.204 0.286 0.369 rg
+1600.00 778.00 280.00 22.00 re B
+1.000 1.000 1.000 rg
+BT /F2 10.5 Tf 1608.00 785.00 Td (AuditoriaHelper) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1607.00 766.00 Td (- dao: AuditoriaDAO) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+1600.00 761.50 m 1880.00 761.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 1607.00 751.50 Td (+ registrar\(tbl, op, id, ant, nvo\)) Tj ET
+BT /F4 8.5 Tf 1607.00 739.00 Td (+ login\(username: String\): void) Tj ET
+0.878 0.910 0.941 rg
+45.00 284.00 330.00 123.00 re f
+1.000 1.000 1.000 rg
+0.078 0.569 0.608 RG
+1.20 w
+42.00 287.00 330.00 123.00 re B
+0.078 0.569 0.608 rg
+42.00 378.00 330.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 50.00 399.00 Td (<<Service>>) Tj ET
+BT /F2 10.5 Tf 50.00 385.00 Td (CitaService) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 49.00 366.00 Td (- citaDAO / medicoDAO / contabilidadDAO) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+42.00 361.50 m 372.00 361.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 49.00 351.50 Td (+ agendarCita\(p, m, f, h, mot\): bool) Tj ET
+BT /F4 8.5 Tf 49.00 339.00 Td (+ verificarSolapamiento\(m, f, h\): bool) Tj ET
+BT /F4 8.5 Tf 49.00 326.50 Td (+ reprogramarCita\(id, f, h\): bool) Tj ET
+BT /F4 8.5 Tf 49.00 314.00 Td (+ cancelarCita\(id, mot\): bool) Tj ET
+BT /F4 8.5 Tf 49.00 301.50 Td (+ atenderCita\(id, sint, diag, trat\): Consulta) Tj ET
+0.878 0.910 0.941 rg
+395.00 292.00 340.00 115.00 re f
+1.000 1.000 1.000 rg
+0.078 0.569 0.608 RG
+1.20 w
+392.00 295.00 340.00 115.00 re B
+0.078 0.569 0.608 rg
+392.00 378.00 340.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 400.00 399.00 Td (<<Service>>) Tj ET
+BT /F2 10.5 Tf 400.00 385.00 Td (DashboardService) Tj ET
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 399.00 366.00 Td (+ obtenerDistribucionPorSexo\(\): Map) Tj ET
+BT /F4 8.5 Tf 399.00 353.50 Td (+ obtenerCitasPorEspecialidad\(\): Map) Tj ET
+BT /F4 8.5 Tf 399.00 341.00 Td (+ obtenerDistribucionRangosEdad\(\): Map) Tj ET
+BT /F4 8.5 Tf 399.00 328.50 Td (+ obtenerMedicosMasConsultados\(n\): Map) Tj ET
+BT /F4 8.5 Tf 399.00 316.00 Td (+ obtenerAtencionesPorMes\(anio\): Map) Tj ET
+BT /F4 8.5 Tf 399.00 303.50 Td (+ obtenerKPIs\(\): Map) Tj ET
+0.878 0.910 0.941 rg
+45.00 124.00 330.00 98.00 re f
+1.000 1.000 1.000 rg
+0.078 0.569 0.608 RG
+1.20 w
+42.00 127.00 330.00 98.00 re B
+0.078 0.569 0.608 rg
+42.00 193.00 330.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 50.00 214.00 Td (<<Service>>) Tj ET
+BT /F2 10.5 Tf 50.00 200.00 Td (AutenticacionService) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 49.00 181.00 Td (- usuarioDAO: UsuarioDAO) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+42.00 176.50 m 372.00 176.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 49.00 166.50 Td (+ autenticar\(usr, pass\): Usuario) Tj ET
+BT /F4 8.5 Tf 49.00 154.00 Td (+ crearUsuario\(u, p, rol, idP\): Usuario) Tj ET
+BT /F4 8.5 Tf 49.00 141.50 Td (+ cambiarPassword\(id, nueva\): void) Tj ET
+0.878 0.910 0.941 rg
+395.00 149.00 340.00 73.00 re f
+1.000 1.000 1.000 rg
+0.078 0.569 0.608 RG
+1.20 w
+392.00 152.00 340.00 73.00 re B
+0.078 0.569 0.608 rg
+392.00 193.00 340.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 400.00 214.00 Td (<<Service>>) Tj ET
+BT /F2 10.5 Tf 400.00 200.00 Td (ContabilidadService) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 399.00 181.00 Td (- contabilidadDAO: ContabilidadDAO) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+392.00 176.50 m 732.00 176.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 399.00 166.50 Td (+ registrarPago\(idCta, m, met, comp\): Pago) Tj ET
+0.878 0.910 0.941 rg
+755.00 271.50 355.00 135.50 re f
+1.000 1.000 1.000 rg
+0.078 0.569 0.608 RG
+1.20 w
+752.00 274.50 355.00 135.50 re B
+0.078 0.569 0.608 rg
+752.00 378.00 355.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 760.00 399.00 Td (<<9 DAOs>>) Tj ET
+BT /F2 10.5 Tf 760.00 385.00 Td (Capa DAO \(JDBC + MySQL\)) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 759.00 366.00 Td (+ PacienteDAO / MedicoDAO / EspecialidadDAO) Tj ET
+BT /F4 8.5 Tf 759.00 353.50 Td (+ CitaDAO / ConsultaMedicaDAO) Tj ET
+BT /F4 8.5 Tf 759.00 341.00 Td (+ ContabilidadDAO \(Libro Mayor + Comprobante\)) Tj ET
+BT /F4 8.5 Tf 759.00 328.50 Td (+ ConsultaReporteDAO \(10 Consultas + 7 Reportes\)) Tj ET
+BT /F4 8.5 Tf 759.00 316.00 Td (+ UsuarioDAO / AuditoriaDAO) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+752.00 311.50 m 1107.00 311.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 759.00 301.50 Td (+ CRUD completo + PreparedStatements) Tj ET
+BT /F4 8.5 Tf 759.00 289.00 Td (+ Transacciones ACID via ConexionBD) Tj ET
+0.878 0.910 0.941 rg
+1167.00 491.50 340.00 110.50 re f
+1.000 1.000 1.000 rg
+0.718 0.525 0.043 RG
+1.20 w
+1164.00 494.50 340.00 110.50 re B
+0.718 0.525 0.043 rg
+1164.00 573.00 340.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 1172.00 594.00 Td (<<Swing UI>>) Tj ET
+BT /F2 10.5 Tf 1172.00 580.00 Td (Main / LoginFrame / MainFrame) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1171.00 561.00 Td (- usuario: Usuario) Tj ET
+BT /F4 8.5 Tf 1171.00 548.50 Td (- tabs: JTabbedPane) Tj ET
+BT /F4 8.5 Tf 1171.00 536.00 Td (- UITheme \(Azul Marino / Menta / Oro\)) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+1164.00 531.50 m 1504.00 531.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 1171.00 521.50 Td (+ main\(args\): void \(GUI / --smoke-test\)) Tj ET
+BT /F4 8.5 Tf 1171.00 509.00 Td (+ construirUI\(\) por RolUsuario) Tj ET
+0.878 0.910 0.941 rg
+1527.00 504.00 355.00 98.00 re f
+1.000 1.000 1.000 rg
+0.718 0.525 0.043 RG
+1.20 w
+1524.00 507.00 355.00 98.00 re B
+0.718 0.525 0.043 rg
+1524.00 573.00 355.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 1532.00 594.00 Td (<<JFreeChart>>) Tj ET
+BT /F2 10.5 Tf 1532.00 580.00 Td (DashboardPanel) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1531.00 561.00 Td (- dashboardService: DashboardService) Tj ET
+BT /F4 8.5 Tf 1531.00 548.50 Td (- 6 KPI Cards + 5 Graficos SQL) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+1524.00 544.00 m 1879.00 544.00 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 1531.00 534.00 Td (+ recargarDatos\(\): void) Tj ET
+BT /F4 8.5 Tf 1531.00 521.50 Td (+ crearGraficoTorta / Barras / Lineas\(\)) Tj ET
+0.878 0.910 0.941 rg
+1167.00 321.50 340.00 110.50 re f
+1.000 1.000 1.000 rg
+0.718 0.525 0.043 RG
+1.20 w
+1164.00 324.50 340.00 110.50 re B
+0.718 0.525 0.043 rg
+1164.00 403.00 340.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 1172.00 424.00 Td (<<Swing UI>>) Tj ET
+BT /F2 10.5 Tf 1172.00 410.00 Td (Modulos Operativos \(Panels\)) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1171.00 391.00 Td (+ CitasPanel \(agenda + atender + receta\)) Tj ET
+BT /F4 8.5 Tf 1171.00 378.50 Td (+ PacientesPanel \(CRUD + HistoriaClinica\)) Tj ET
+BT /F4 8.5 Tf 1171.00 366.00 Td (+ MedicosPanel \(CRUD + HorarioAtencion\)) Tj ET
+BT /F4 8.5 Tf 1171.00 353.50 Td (+ SeguridadAuditoriaPanel \(Users + Logs\)) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+1164.00 349.00 m 1504.00 349.00 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 1171.00 339.00 Td (+ onDataChanged -> refresca Dashboard) Tj ET
+0.878 0.910 0.941 rg
+1527.00 334.00 355.00 98.00 re f
+1.000 1.000 1.000 rg
+0.718 0.525 0.043 RG
+1.20 w
+1524.00 337.00 355.00 98.00 re B
+0.718 0.525 0.043 rg
+1524.00 403.00 355.00 32.00 re B
+1.000 1.000 1.000 rg
+BT /F3 8.5 Tf 1532.00 424.00 Td (<<Swing UI>>) Tj ET
+BT /F2 10.5 Tf 1532.00 410.00 Td (Contabilidad / Consultas / Diagramas) Tj ET
+0.118 0.161 0.231 rg
+BT /F4 8.5 Tf 1531.00 391.00 Td (+ ContabilidadPanel \(CxC + Comprobante + Libro Mayor\)) Tj ET
+BT /F4 8.5 Tf 1531.00 378.50 Td (+ ConsultasReportesPanel \(10 SQL + 7 Rep + PDFs\)) Tj ET
+BT /F4 8.5 Tf 1531.00 366.00 Td (+ DiagramasPanel \(UML + ER + Abrir PDFs\)) Tj ET
+0.804 0.843 0.886 RG
+0.80 w
+1524.00 361.50 m 1879.00 361.50 l S
+0.059 0.161 0.259 rg
+BT /F4 8.5 Tf 1531.00 351.50 Td (+ Desktop.open\(PDF\) + Print + Export CSV) Tj ET
+
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000279 00000 n 
+0000000376 00000 n 
+0000000478 00000 n 
+0000000583 00000 n 
+0000000678 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+29043
+%%EOF

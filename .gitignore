@@ -1,0 +1,18 @@
+# Compilados Java
+out/
+*.class
+sources.txt
+
+# Archivos temporales de Office / Windows
+~$*.docx
+~$*.xlsx
+Thumbs.db
+Desktop.ini
+
+# Logs temporales de backup
+backup/output/*.log
+
+# Configuraciones locales de IDE
+.vscode/
+.idea/
+*.iml
